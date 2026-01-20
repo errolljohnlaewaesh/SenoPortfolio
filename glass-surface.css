@@ -1,0 +1,31 @@
+.glass-surface {
+  position: relative;
+  --glass-frost: 0;
+  --glass-saturation: 1;
+  --filter-id: none;
+}
+
+.glass-surface--svg {
+  filter: var(--filter-id);
+}
+
+.glass-surface--fallback {
+  backdrop-filter: blur(11px);
+  -webkit-backdrop-filter: blur(11px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.glass-surface__filter {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.glass-surface__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
